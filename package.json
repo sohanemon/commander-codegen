@@ -34,7 +34,7 @@
 	},
 	"dependencies": {
 		"commander": "^15.0.0",
-		"inquirer": "^14.0.2"
+		"inquirer": "^15.0.0"
 	},
 	"license": "MIT",
 	"repository": {
